@@ -1,0 +1,490 @@
+[
+    {
+        "title": "Introduction to Algorithms",
+        "author": "Cormen, Leiserson, Rivest, Stein",
+        "subject": "Computer Science Engineering",
+        "review": "Best algorithm bible; deep and thorough.",
+        "link": "https://books.google.com/books?id=RSMuEAAAQBAJ",
+        "rating": 5.0
+    },
+    {
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "subject": "Computer Science Engineering",
+        "review": "Must-read for writing clean, maintainable code.",
+        "link": "https://books.google.com/books?id=hjEFCAAAQBAJ",
+        "rating": 5.0
+    },
+    {
+        "title": "Design Patterns",
+        "author": "Erich Gamma",
+        "subject": "Computer Science Engineering",
+        "review": "Classic reference for reusable software designs.",
+        "link": "https://books.google.com/books?id=6oHuKQe3TjQC",
+        "rating": 5.0
+    },
+    {
+        "title": "Code Complete",
+        "author": "Steve McConnell",
+        "subject": "Computer Science Engineering",
+        "review": "Practical advice for real-world coding.",
+        "link": "https://books.google.com/books?id=LpVCAwAAQBAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Operating System Concepts",
+        "author": "Silberschatz",
+        "subject": "Computer Science Engineering",
+        "review": "Excellent OS fundamentals with diagrams.",
+        "link": "https://books.google.com/books?id=Z7cqAAAAQBAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Computer Networks",
+        "author": "Andrew S. Tanenbaum",
+        "subject": "Computer Science Engineering",
+        "review": "Networking explained simply and clearly.",
+        "link": "https://books.google.com/books?id=Pd-z64SJRBAC",
+        "rating": 4.5
+    },
+    {
+        "title": "Artificial Intelligence: A Modern Approach",
+        "author": "Russell & Norvig",
+        "subject": "Artificial Intelligence & Machine Learning",
+        "review": "Most complete guide on AI fundamentals.",
+        "link": "https://books.google.com/books?id=koFptAEACAAJ",
+        "rating": 5.0
+    },
+    {
+        "title": "Deep Learning",
+        "author": "Goodfellow, Bengio",
+        "subject": "Artificial Intelligence & Machine Learning",
+        "review": "The DL bible for serious ML learners.",
+        "link": "https://www.deeplearningbook.org/",
+        "rating": 5.0
+    },
+    {
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "subject": "Computer Science Engineering",
+        "review": "Great for Python beginners.",
+        "link": "https://books.google.com/books?id=s10xEAAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "subject": "Computer Science Engineering",
+        "review": "Timeless programming wisdom.",
+        "link": "https://books.google.com/books?id=5wBQEp6ruIAC",
+        "rating": 5.0
+    },
+    {
+        "title": "Database System Concepts",
+        "author": "Silberschatz & Korth",
+        "subject": "Computer Science Engineering",
+        "review": "Gold standard DB textbook.",
+        "link": "https://books.google.com/books?id=CnSZCgAAQBAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Introduction to Machine Learning",
+        "author": "Alpaydin",
+        "subject": "Artificial Intelligence & Machine Learning",
+        "review": "Solid ML introduction.",
+        "link": "https://books.google.com/books?id=tZnRBQAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Neural Networks and Deep Learning",
+        "author": "Charu C. Aggarwal",
+        "subject": "Artificial Intelligence & Machine Learning",
+        "review": "Good foundations for neural networks.",
+        "link": "https://books.google.com/books?id=TT1yDwAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Computer Organization and Design",
+        "author": "Patterson & Hennessy",
+        "subject": "Computer Science Engineering",
+        "review": "Clear explanation of computer architecture.",
+        "link": "https://books.google.com/books?id=mpwkDAAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Java: The Complete Reference",
+        "author": "Herbert Schildt",
+        "subject": "Computer Science Engineering",
+        "review": "Great go-to Java reference.",
+        "link": "https://books.google.com/books?id=of9QDwAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Eloquent JavaScript",
+        "author": "Marijn Haverbeke",
+        "subject": "Computer Science Engineering",
+        "review": "Best beginner-friendly JS book.",
+        "link": "https://eloquentjavascript.net/",
+        "rating": 4.5
+    },
+    {
+        "title": "C Programming Language",
+        "author": "Kernighan & Ritchie",
+        "subject": "Computer Science Engineering",
+        "review": "The classic 'K&R C' book.",
+        "link": "https://books.google.com/books?id=Yi5FYP0Y8EC",
+        "rating": 5.0
+    },
+    {
+        "title": "Refactoring",
+        "author": "Martin Fowler",
+        "subject": "Computer Science Engineering",
+        "review": "Best guide for improving code structure.",
+        "link": "https://books.google.com/books?id=1MsETFPD3I0C",
+        "rating": 4.5
+    },
+    {
+        "title": "Cracking the Coding Interview",
+        "author": "Gayle Laakmann McDowell",
+        "subject": "Computer Science Engineering",
+        "review": "Best book for coding placement prep.",
+        "link": "https://books.google.com/books?id=jD8iswEACAAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Engineering Mechanics",
+        "author": "R.S. Khurmi",
+        "subject": "Mechanical Engineering",
+        "review": "Clear explanations of fundamentals.",
+        "link": "https://www.google.com/search?q=Engineering+Mechanics+R.S.+Khurmi+pdf",
+        "rating": 4.0
+    },
+    {
+        "title": "Strength of Materials",
+        "author": "B.C. Punmia",
+        "subject": "Mechanical Engineering",
+        "review": "Very easy to understand concepts.",
+        "link": "https://www.google.com/search?q=Strength+of+Materials+B.C.+Punmia+pdf",
+        "rating": 4.0
+    },
+    {
+        "title": "Theory of Machines",
+        "author": "S.S. Rattan",
+        "subject": "Mechanical Engineering",
+        "review": "Good for engineering exams.",
+        "link": "https://books.google.com/books?id=U8e7AAAAQBAJ",
+        "rating": 3.5
+    },
+    {
+        "title": "Fluid Mechanics",
+        "author": "R.K. Bansal",
+        "subject": "Mechanical Engineering",
+        "review": "Well-explained with solved examples.",
+        "link": "https://www.google.com/search?q=Fluid+Mechanics+R.K.+Bansal+pdf",
+        "rating": 4.0
+    },
+    {
+        "title": "Heat Transfer",
+        "author": "J.P. Holman",
+        "subject": "Mechanical Engineering",
+        "review": "Great introduction to heat transfer.",
+        "link": "https://books.google.com/books?id=jQdRAAAAMAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Mechanical Engineering Handbook",
+        "author": "Sadhu Singh",
+        "subject": "Mechanical Engineering",
+        "review": "Good multi-topic reference.",
+        "link": "https://www.google.com/search?q=Mechanical+Engineering+Handbook+Sadhu+Singh+pdf",
+        "rating": 3.5
+    },
+    {
+        "title": "Manufacturing Processes",
+        "author": "P.N. Rao",
+        "subject": "Mechanical Engineering",
+        "review": "Well structured and student-friendly.",
+        "link": "https://www.google.com/search?q=Manufacturing+Processes+P.N.+Rao+pdf",
+        "rating": 3.5
+    },
+    {
+        "title": "Engineering Thermodynamics",
+        "author": "P.K. Nag",
+        "subject": "Mechanical Engineering",
+        "review": "Best for both beginners and experts.",
+        "link": "https://books.google.com/books?id=TpVjQgAACAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Machine Design",
+        "author": "Shigley",
+        "subject": "Mechanical Engineering",
+        "review": "Industry-standard machine design reference.",
+        "link": "https://books.google.com/books?id=u-w3ngEACAAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "CAD/CAM",
+        "author": "Groover",
+        "subject": "Mechanical Engineering",
+        "review": "Great for beginners in CAD/CAM.",
+        "link": "https://books.google.com/books?id=SxhTAAAAMAAJ",
+        "rating": 3.5
+    },
+    {
+        "title": "Industrial Engineering Handbook",
+        "author": "Maynard",
+        "subject": "Mechanical Engineering",
+        "review": "Detailed and useful reference.",
+        "link": "https://books.google.com/books?id=FZRQAAAAMAAJ",
+        "rating": 3.5
+    },
+    {
+        "title": "IC Engine Fundamentals",
+        "author": "Heywood",
+        "subject": "Mechanical Engineering",
+        "review": "Gold standard for internal combustion engines.",
+        "link": "https://books.google.com/books?id=u9FGAQAAIAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Mechatronics",
+        "author": "Bolton",
+        "subject": "Robotics & Automation",
+        "review": "Very clear for beginners.",
+        "link": "https://books.google.com/books?id=mdEqAQAAMAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Materials Science & Engineering",
+        "author": "Callister",
+        "subject": "Mechanical Engineering",
+        "review": "Best introduction to materials science.",
+        "link": "https://books.google.com/books?id=ERHFAgAAQBAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Control Systems Engineering",
+        "author": "Nise",
+        "subject": "Electrical Engineering",
+        "review": "Clear illustrations and examples.",
+        "link": "https://books.google.com/books?id=jZ5QAAAACAAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Robotics and Control",
+        "author": "R.K. Mittal",
+        "subject": "Robotics & Automation",
+        "review": "Good Indian-university reference.",
+        "link": "https://www.google.com/search?q=Robotics+and+Control+R.K.+Mittal+pdf",
+        "rating": 3.5
+    },
+    {
+        "title": "Introduction to Robotics",
+        "author": "Craig",
+        "subject": "Robotics & Automation",
+        "review": "Excellent robotics fundamentals.",
+        "link": "https://books.google.com/books?id=DnARngEACAAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Modern Control Engineering",
+        "author": "Ogata",
+        "subject": "Electrical Engineering",
+        "review": "Classic textbook in control engineering.",
+        "link": "https://books.google.com/books?id=I2JQAAAAMAAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Automation, Production Systems & CIM",
+        "author": "Groover",
+        "subject": "Robotics & Automation",
+        "review": "Great for manufacturing automation.",
+        "link": "https://books.google.com/books?id=iYBQAAAAMAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Pattern Recognition & Machine Learning",
+        "author": "Bishop",
+        "subject": "Artificial Intelligence & Machine Learning",
+        "review": "Very mathematical, excellent.",
+        "link": "https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf",
+        "rating": 5.0
+    },
+    {
+        "title": "Hands-On Machine Learning",
+        "author": "Aurélien Géron",
+        "subject": "Artificial Intelligence & Machine Learning",
+        "review": "Best practical ML book.",
+        "link": "https://books.google.com/books?id=HHetDwAAQBAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Introduction to Data Mining",
+        "author": "Tan",
+        "subject": "Data Science",
+        "review": "Good foundational DM concepts.",
+        "link": "https://books.google.com/books?id=eLlNdBrgkUC",
+        "rating": 4.0
+    },
+    {
+        "title": "Python Data Science Handbook",
+        "author": "Jake VanderPlas",
+        "subject": "Data Science",
+        "review": "Great DS coding reference.",
+        "link": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+        "rating": 4.5
+    },
+    {
+        "title": "Data Science from Scratch",
+        "author": "Joel Grus",
+        "subject": "Data Science",
+        "review": "Perfect beginner entry.",
+        "link": "https://books.google.com/books?id=TIuWCgAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Reinforcement Learning",
+        "author": "Sutton & Barto",
+        "subject": "Artificial Intelligence & Machine Learning",
+        "review": "The RL bible.",
+        "link": "http://incompleteideas.net/book/the-book-2nd.html",
+        "rating": 5.0
+    },
+    {
+        "title": "Applied Cryptography",
+        "author": "Bruce Schneier",
+        "subject": "Cyber Security",
+        "review": "Must-read for cryptography basics.",
+        "link": "https://books.google.com/books?id=pc33AwAAQBAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "The Web Application Hacker's Handbook",
+        "author": "Stuttard",
+        "subject": "Cyber Security",
+        "review": "Fantastic for penetration testing.",
+        "link": "https://books.google.com/books?id=cEWJAwAAQBAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Black Hat Python",
+        "author": "Justin Seitz",
+        "subject": "Cyber Security",
+        "review": "Python hacking made understandable.",
+        "link": "https://books.google.com/books?id=AxBIDwAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "CompTIA Security+ Guide",
+        "author": "Mark Ciampa",
+        "subject": "Cyber Security",
+        "review": "Good for fundamentals.",
+        "link": "https://books.google.com/books?id=5WMLEAAAQBAJ",
+        "rating": 3.5
+    },
+    {
+        "title": "Blockchain Basics",
+        "author": "Daniel Drescher",
+        "subject": "Computer Science Engineering",
+        "review": "Excellent simple explanation.",
+        "link": "https://books.google.com/books?id=4TdEDwAAQBAJ",
+        "rating": 3.5
+    },
+    {
+        "title": "Data Algorithms",
+        "author": "Mahmoud Parsian",
+        "subject": "Data Science",
+        "review": "Hands-on algorithms.",
+        "link": "https://books.google.com/books?id=2hQmrgEACAAJ",
+        "rating": 3.5
+    },
+    {
+        "title": "Practical Statistics for Data Scientists",
+        "author": "Bruce & Gedeck",
+        "subject": "Data Science",
+        "review": "Simple stats for ML.",
+        "link": "https://books.google.com/books?id=gaDVDwAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Computer Security",
+        "author": "Stallings",
+        "subject": "Cyber Security",
+        "review": "Comprehensive intro.",
+        "link": "https://books.google.com/books?id=iO5QAAAACAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Hacking: The Art of Exploitation",
+        "author": "Jon Erickson",
+        "subject": "Cyber Security",
+        "review": "Amazing deep-level understanding.",
+        "link": "https://books.google.com/books?id=1eBVCgAAQBAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Electronic Devices and Circuits",
+        "author": "Oppenheim",
+        "subject": "Electronics & Communication Engineering",
+        "review": "Very detailed.",
+        "link": "https://books.google.com/books?id=i7B9PgAACAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "RF Circuit Design",
+        "author": "Chris Bowick",
+        "subject": "Electronics & Communication Engineering",
+        "review": "Simple and practical.",
+        "link": "https://books.google.com/books?id=Dw4kAQAAMAAJ",
+        "rating": 3.5
+    },
+    {
+        "title": "Communication Systems",
+        "author": "Simon Haykin",
+        "subject": "Electronics & Communication Engineering",
+        "review": "Gold standard for theory.",
+        "link": "https://books.google.com/books?id=KLlmQgAACAAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Digital Electronics",
+        "author": "Morris Mano",
+        "subject": "Electronics & Communication Engineering",
+        "review": "Must-read for all ECE students.",
+        "link": "https://books.google.com/books?id=BfgmPgAACAAJ",
+        "rating": 4.5
+    },
+    {
+        "title": "Microwave Engineering",
+        "author": "Pozar",
+        "subject": "Electronics & Communication Engineering",
+        "review": "Most recommended.",
+        "link": "https://books.google.com/books?id=JegbAAAAQBAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Embedded Systems",
+        "author": "Raj Kamal",
+        "subject": "Electronics & Communication Engineering",
+        "review": "Good beginner-friendly text.",
+        "link": "https://books.google.com/books?id=hZBTAAAAMAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Optical Fiber Communications",
+        "author": "Gerd Keiser",
+        "subject": "Electronics & Communication Engineering",
+        "review": "Great industry relevance.",
+        "link": "https://books.google.com/books?id=RKVTAAAAMAAJ",
+        "rating": 4.0
+    },
+    {
+        "title": "Antenna Theory",
+        "author": "Balanis",
+        "subject": "Electronics & Communication Engineering",
+        "review": "Classic reference for antennas.",
+        "link": "https://books.google.com/books?id=rlVRAAAAMAAJ",
+        "rating": 4.5
+    }
+]
